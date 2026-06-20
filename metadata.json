@@ -1,0 +1,6 @@
+{
+  "name": "LMS TPQ",
+  "description": "Sistem Manajemen Pembelajaran digital untuk Taman Pendidikan Al-Qur'an (TPQ) dengan manajemen murid, absensi, penilaian, laporan, dan portal belajar Al-Qur'an, Doa dan Hadits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

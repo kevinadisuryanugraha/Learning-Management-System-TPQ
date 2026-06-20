@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-natural-bg: #FDFBF7;
+  --color-natural-text: #4F4A45;
+  --color-natural-green-dark: #3A4D39;
+  --color-natural-green-mid: #4F6F52;
+  --color-natural-green-light: #739072;
+  --color-natural-sage: #A9B388;
+  --color-natural-beige: #ECE3CE;
+  --color-natural-taupe: #827C76;
+  --color-natural-border: #E5E1DA;
+  --color-natural-red: #9A3B3B;
+
+  /* Override Tailwind CSS core colors with Natural Tones colors for instant visual transition across the entire app */
+  --color-slate-50: #FDFBF7;
+  --color-slate-100: #F4F1EA;
+  --color-slate-200: #E5E1DA;
+  --color-slate-300: #D8D2C4;
+  --color-slate-400: #A8A196;
+  --color-slate-500: #827C76;
+  --color-slate-600: #6B655E;
+  --color-slate-700: #57524C;
+  --color-slate-800: #4F4A45;
+  --color-slate-900: #3A3530;
+
+  --color-emerald-50: #FDFBF7;
+  --color-emerald-100: #ECE3CE;
+  --color-emerald-200: #D0D9CD;
+  --color-emerald-300: #A9B388;
+  --color-emerald-400: #739072;
+  --color-emerald-505: #5E7A60;
+  --color-emerald-500: #4F6F52;
+  --color-emerald-600: #3A4D39;
+  --color-emerald-700: #2C382B;
+  --color-emerald-800: #1D251D;
+  --color-emerald-900: #0E120E;
+
+  --color-green-50: #FDFBF7;
+  --color-green-100: #ECE3CE;
+  --color-green-200: #D0D9CD;
+  --color-green-300: #A9B388;
+  --color-green-400: #739072;
+  --color-green-500: #4F6F52;
+  --color-green-600: #3A4D39;
+  --color-green-700: #2C382B;
+  --color-green-800: #1D251D;
+  --color-green-900: #0E120E;
+
+  --color-indigo-50: #FDFBF7;
+  --color-indigo-100: #ECE3CE;
+  --color-indigo-200: #D0D9CD;
+  --color-indigo-300: #A9B388;
+  --color-indigo-400: #739072;
+  --color-indigo-500: #4F6F52;
+  --color-indigo-600: #3A4D39;
+  --color-indigo-700: #2C382B;
+  --color-indigo-800: #1D251D;
+
+  --color-teal-50: #FDFBF7;
+  --color-teal-100: #ECE3CE;
+  --color-teal-200: #D0D9CD;
+  --color-teal-300: #A9B388;
+  --color-teal-400: #739072;
+  --color-teal-500: #4F6F52;
+  --color-teal-600: #3A4D39;
+  --color-teal-700: #2C382B;
+
+  --color-blue-50: #FDFBF7;
+  --color-blue-100: #ECE3CE;
+  --color-blue-200: #D0D9CD;
+  --color-blue-300: #A9B388;
+  --color-blue-400: #739072;
+  --color-blue-500: #4F6F52;
+  --color-blue-600: #3A4D39;
+  --color-blue-700: #2C382B;
+
+  --color-amber-50: #FFFDF9;
+  --color-amber-100: #F7ECD4;
+  --color-amber-200: #ECD9AF;
+  --color-amber-300: #E2BF7A;
+  --color-amber-500: #C49141;
+  --color-amber-600: #A57529;
+
+  --color-red-50: #FDF6F6;
+  --color-red-100: #FADAD9;
+  --color-red-500: #9A3B3B;
+  --color-red-600: #832F2F;
+  --color-red-700: #6D2424;
+
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: var(--color-natural-bg);
+  color: var(--color-natural-text);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--color-natural-green-dark);
+}
